@@ -57,6 +57,18 @@ FILMS = {
         "imdb_url": "https://www.imdb.com/title/tt0367594/"
     },
 
+    "3001": {
+        "title": "Титаник",
+        "year": 1997,
+        "description": "Молодой аристократ влюбляется в бедную художницу на борту роскошного, потерпевшего крушение лайнера «Титаник».",
+        "duration": "194 мин.",
+        "producer": "Paramount Pictures, 20th Century Fox (США)",
+        "imdb_rating": 8.0,
+        "personal_rating": "9.0",
+        "image_url": "https://upload.wikimedia.org/wikipedia/ru/1/19/Titanic_%28Official_Film_Poster%29.png",
+        "imdb_url": "https://www.imdb.com/title/tt0120338/"
+    },
+
     "4001": {
         "title": "Симпсоны",
         "year": 1989,
